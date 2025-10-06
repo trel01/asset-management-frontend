@@ -1,0 +1,105 @@
+/* Status */
+.status-normal {
+  color: #10b981; /* เขียว = ปกติ */
+  font-weight: 600;
+}
+.status-damaged {
+  color: #F59E0B; /* ส้ม = ชำรุด */
+  font-weight: 600;
+}
+.status-depreciated {
+  color: #8B5CF6; /* ส้มเข้ม = เสื่อมคุณภาพ */
+  font-weight: 600;
+}
+.status-broken {
+  color: #ef4444; /* แดง = พัง */
+  font-weight: 600;
+}
+.status-lost {
+  color: #6b7280; /* เทา = สูญหาย */
+  font-weight: 600;
+}
+
+.dashboard-container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  flex: 1;
+  color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card-value {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.latest-assets {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.latest-assets h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.latest-assets table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.latest-assets th, .latest-assets td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.latest-assets tr:hover {
+  background-color: #f9fafb;
+}
+
+.status.normal {
+  color: #10B981;
+  font-weight: bold;
+}
+
+.status.broken {
+  color: #F59E0B;
+  font-weight: bold;
+}
+
+.status.lost {
+  color: #EF4444;
+  font-weight: bold;
+}
+
+.loading {
+  font-size: 18px;
+  text-align: center;
+  margin-top: 50px;
+}

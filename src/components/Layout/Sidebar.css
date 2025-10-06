@@ -1,0 +1,39 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color: #1e293b; /* สีเข้มเข้ากับ navbar */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-list li {
+  margin-bottom: 15px;
+}
+
+.sidebar-list li a {
+  color: #cbd5e1; /* สีตัวอักษรอ่อน */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  display: block;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-list li a:hover {
+  background-color: #2563eb; /* สีน้ำเงินเมื่อ hover */
+  color: white;
+}
+
+.sidebar-list li a.active {
+  background-color: #3b82f6; /* สี active */
+  color: white;
+  font-weight: bold;
+}
